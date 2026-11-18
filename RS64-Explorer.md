@@ -1,12 +1,23 @@
 # Getting started
 
+> [!IMPORTANT]
+> Very unfinished and very much a work in progress.
+>
+> **I don't recommend using it to make mods currently as things could change.**
+>
+> The explorer works, but some features are missing or incomplete.
+>
+> User Experience is still **very very** rough.
+>
+> Docs are still being actively updated and changed. This notice will be removed once I'm confident in the tool usage/robustness.
+
 ## What you need
 
 - **Your own ROM** of *Star Wars: Rogue Squadron* (USA v1.0). The explorer reads everything from it, and it never leaves your computer.
 - **Chrome or Edge** on desktop. Other browsers can view and export, but not [Play in game](Saving-Testing-and-Sharing#play-in-game).
 - **[The game](https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases)**, to play what you make.
 
-Open the [RS64 Explorer](https://mikesemicolond.github.io/RogueSquadron64Recomp/tools/web/rs64-explorer/) and drop your ROM on it. **What do you want to make?** (the flag button) shows where to start.
+Open the [RS64 Explorer](https://mikesemicolond.github.io/RogueSquadron64Recomp/tools/web/rs64-explorer/) and drop your ROM on it. The flag button shows where to start on each kind of mod.
 
 ## Moving around the view
 
